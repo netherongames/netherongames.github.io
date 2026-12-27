@@ -165,9 +165,9 @@ dialog video { width: 100%; max-height: 84vh; border-radius: 16px; background: #
 /* ---------- smaller screens */
 @media (max-width: 860px) {
   :root { --lane: 0px; }
-  .isle { width: 58vw; } .isle-pond { left: -17vw; bottom: 13%; } .isle-mine { right: -19vw; bottom: 3%; }
+  .isle { width: min(58vw, 380px); } .isle-pond { left: -17vw; bottom: 13%; } .isle-mine { right: -19vw; bottom: 3%; }
   .walker { left: 44%; width: 92px; bottom: 34px; } .moth { left: 32%; bottom: 128px; }
-  .name { top: 38%; } .name h1 { font-size: 16.6vw; }
+  .name { top: 38%; } .name h1 { font-size: min(16.6vw, 6rem); }
   .snaps { grid-template-columns: repeat(3, 74vw); overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: calc(var(--gutter) * -1); padding: 10px var(--gutter) 34px; }
   .snaps li { scroll-snap-align: center; }
   .wake .in { padding-bottom: 82vw; } .nwhero { width: 118vw; max-width: none; right: -12vw; bottom: 0; }

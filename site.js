@@ -35,7 +35,7 @@ function hang(dt) {
   }
   const sway = still ? 0 : Math.sin(performance.now() / 1500) * 1.6;
   lamp.style.setProperty("--w", wide + "px"); lamp.style.setProperty("--drop", Math.max(34, drop + 30) + "px");
-  const up = small ? -seen : 0;   // on a phone it stays in the opening
+  const up = small ? -scrollY : 0;   // on a phone it stays in the opening
   lamp.style.transform = `translate(${x - wide / 2}px, ${up}px) rotate(${angle + sway}deg)`;
   lamp.style.visibility = up < -h ? "hidden" : "";
   const a = (angle + sway) * Math.PI / 180, len = drop + tall * .59;

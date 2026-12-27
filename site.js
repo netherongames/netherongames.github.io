@@ -1,7 +1,12 @@
 "use strict";
 /* ---- what changes: set a game to true once it can be downloaded; add the pages of the studio when they exist ---- */
 const ON_GOOGLE_PLAY = { mossy: false, namewake: false, miner: false };
-const SOCIAL = { YouTube: "", X: "", Instagram: "", Reddit: "" };
+const SOCIAL = {
+  YouTube: "https://www.youtube.com/@xNetheron",
+  X: "https://x.com/minhson3756",
+  Reddit: "https://www.reddit.com/user/Complex-Ad-9726/",
+  Instagram: "",
+};
 
 const $ = (s, from = document) => from.querySelector(s), $$ = (s, from = document) => [...from.querySelectorAll(s)];
 const root = document.documentElement, still = matchMedia("(prefers-reduced-motion: reduce)").matches;

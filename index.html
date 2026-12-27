@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Netheron: small worlds with a warm light inside</title>
+<meta name="description" content="Netheron is a tiny indie studio making mobile games: Mossy Falls, Namewake and Miner's Keep.">
+<meta name="theme-color" content="#16073f">
+<meta property="og:title" content="Netheron">
+<meta property="og:description" content="A tiny indie studio. Cozy fishing, pixel adventures and deep mines: small worlds with a warm light inside.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://netherongames.github.io/">
+<meta property="og:image" content="https://netherongames.github.io/img/share.jpg">
+<link rel="canonical" href="https://netherongames.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png">
+<link rel="preload" href="fonts/Fredoka-700.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#games">Skip to the games</a>
+
+<!-- the studio's lantern: hangs over the name, then goes down through the worlds with you. Click it. -->
+<button class="lamp" id="lamp" type="button" aria-pressed="true" aria-label="Lantern: turn the light off or on">
+  <span class="rope"></span>
+  <span class="body"><span class="halo"></span><span class="glass"></span><img class="flame" src="img/flame.webp" alt=""><img class="frame" src="img/lantern.webp" alt="" width="460" height="718"></span>
+</button>
+<div class="night" id="night" aria-hidden="true"></div>
+
+<header class="top" id="top">
+  <div class="ceiling" data-drift="-.10" aria-hidden="true"></div>
+  <canvas class="sparks" id="sparks" aria-hidden="true"></canvas>
+  <div class="hills" data-drift=".06" aria-hidden="true"></div>
+  <div class="isle isle-pond" data-drift="-.14" aria-hidden="true"><img src="img/pond.webp" alt="" width="625" height="552"><i class="win w1"></i><i class="win w2"></i><i class="fall"></i></div>
+  <div class="isle isle-mine" data-drift="-.20" aria-hidden="true"><img src="img/mine.webp" alt="" width="663" height="457"><i class="win m1"></i><i class="win m2"></i><i class="gem"></i></div>
+  <div class="walker" data-drift="-.03" aria-hidden="true"><img class="him" src="img/hero.webp" alt="" width="405" height="360"><img class="scarf" src="img/hero.webp" alt=""></div>
+  <div class="moth" id="moth" aria-hidden="true"><img class="wing left" src="img/moth.webp" alt=""><img class="wing right" src="img/moth.webp" alt=""><img class="ball" src="img/moth.webp" alt="" width="401" height="281"></div>
+
+  <div class="name">
+    <h1 aria-label="Netheron"><span>N</span><span>e</span><span>t</span><span>h</span><span>e</span><span>r</span><span>o</span><span>n</span></h1>
+    <p>Small worlds with a warm light inside.</p>
+    <a class="go" href="#games">See the games</a>
+  </div>
+</header>
+
+<main id="games">
+
+<section class="world mossy" id="mossy-falls" aria-labelledby="h-mossy">
+  <svg class="rock roof" viewBox="0 0 1600 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1600V46C1520 92 1450 60 1360 74 1290 85 1262 118 1180 104 1090 88 1060 44 960 52 860 60 820 108 720 96 640 86 610 50 520 58 420 66 380 112 270 98 170 86 110 40 0 70Z"/></svg>
+  <video class="scene" data-play muted loop playsinline preload="none" poster="img/poster_mossy_pond.webp" src="video/mossy_pond.mp4" aria-hidden="true"></video>
+  <canvas class="rings" id="rings" aria-hidden="true"></canvas>
+  <div class="in">
+    <div class="words rise">
+      <img class="badge" src="img/icon_mossy.webp" alt="" width="72" height="72">
+      <h2 id="h-mossy">Mossy Falls</h2>
+      <p>Fish from the pier, grow vegetables and turn a tree house into your own. Nothing here ever rushes you.</p>
+      <div class="acts">
+        <button class="btn" data-trailer="video/mossy_trailer.mp4" data-name="Mossy Falls">Watch the trailer</button>
+        <a class="store" data-game="mossy" href="https://play.google.com/store/apps/details?id=com.netheron.mossyfalls.game">Google Play</a>
+      </div>
+    </div>
+    <ul class="snaps">
+      <li class="rise"><video data-play muted loop playsinline preload="none" poster="img/poster_mossy_farm.webp" src="video/mossy_farm.mp4"></video><b>Sow and harvest</b></li>
+      <li class="rise"><video data-play muted loop playsinline preload="none" poster="img/poster_mossy_home.webp" src="video/mossy_home.mp4"></video><b>Make a home</b></li>
+      <li class="rise"><video data-play muted loop playsinline preload="none" poster="img/poster_mossy_dress.webp" src="video/mossy_dress.mp4"></video><b>Dress up</b></li>
+    </ul>
+  </div>
+  <svg class="rock floor" viewBox="0 0 1600 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120H1600V60C1500 20 1400 74 1290 58 1180 42 1120 14 1000 34 880 54 830 90 700 70 580 52 520 18 400 36 280 54 180 88 0 50Z"/></svg>
+</section>
+
+<section class="world wake" id="namewake" aria-labelledby="h-wake">
+  <svg class="rock roof" viewBox="0 0 1600 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1600V60C1500 100 1420 50 1300 70 1210 85 1150 114 1050 92 950 70 900 40 790 60 690 78 640 116 530 100 430 86 380 44 270 56 170 66 90 100 0 52Z"/></svg>
+  <div class="valley" id="valley" aria-hidden="true"><div class="grey"></div><div class="mist"></div><div class="colour"></div></div>
+  <div class="in">
+    <div class="words rise">
+      <img class="badge" src="img/icon_namewake.webp" alt="" width="72" height="72">
+      <h2 id="h-wake">Namewake</h2>
+      <p>Whoever forgets their name turns grey. Win a fight and someone gets theirs back, and the colour returns around them.</p>
+      <p class="small">A pixel art story, told chapter by chapter. No gacha, no energy, plays offline.</p>
+      <div class="acts">
+        <button class="btn" data-trailer="video/namewake_trailer.mp4" data-name="Namewake">Watch the trailer</button>
+        <a class="store" data-game="namewake" href="https://play.google.com/store/apps/details?id=com.netheron.namewake">Google Play</a>
+      </div>
+    </div>
+    <video class="fight rise" data-play muted loop playsinline preload="none" poster="img/poster_namewake_fight.webp" src="video/namewake_fight.mp4" aria-label="A fight in Namewake: colour comes back to the ground"></video>
+  </div>
+  <img class="nwhero" data-drift="-.08" src="img/nw_hero.webp" alt="" width="1000" height="574" loading="lazy">
+  <svg class="rock floor" viewBox="0 0 1600 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120H1600V40C1480 80 1400 30 1270 44 1150 58 1090 96 960 78 840 62 790 24 660 38 540 50 480 92 350 76 230 62 140 22 0 58Z"/></svg>
+</section>
+
+<section class="world keep" id="miners-keep" aria-labelledby="h-keep">
+  <div class="in">
+    <video class="siege rise" data-play muted loop playsinline preload="none" poster="img/poster_miner_fight.webp" src="video/miner_fight.mp4" aria-label="Miner's Keep: the tower holds off a boss"></video>
+    <div class="words rise">
+      <img class="badge" src="img/icon_miner.webp" alt="" width="72" height="72">
+      <h2 id="h-keep">Miner’s Keep</h2>
+      <p>Every monster in the caves wants your tower gone. Hold the line up top while your miners dig below, even when the game is closed.</p>
+      <div class="acts">
+        <button class="btn" data-trailer="video/miner_trailer.mp4" data-name="Miner’s Keep">Watch the trailer</button>
+        <a class="store" data-game="miner" href="https://play.google.com/store/apps/details?id=com.netheron.miners.keep">Google Play</a>
+      </div>
+    </div>
+  </div>
+  <div class="cave" aria-hidden="true">
+    <img src="img/mk_cave.webp" alt="" width="1536" height="1024" loading="lazy">
+    <i class="glow" style="--x:11.2%;--y:24.6%"></i><i class="glow" style="--x:47.5%;--y:24.6%;--d:-.8s"></i><i class="glow" style="--x:85.7%;--y:25.2%;--d:-1.7s"></i>
+    <i class="glow" style="--x:30.3%;--y:65.5%;--d:-.4s"></i><i class="glow" style="--x:75.3%;--y:65.8%;--d:-1.2s"></i>
+    <i class="glow blue" style="--x:49%;--y:47%"></i>
+    <canvas class="chips" id="chips"></canvas>
+  </div>
+</section>
+
+</main>
+
+<footer class="end" id="studio">
+  <div class="in">
+    <img src="img/logo.webp" alt="" width="88" height="88">
+    <div>
+      <h2>Netheron is one very small studio.</h2>
+      <p>If you found a bug, have an idea, or just want to say hello, write to us. We read everything.</p>
+      <p><a class="mail" href="mailto:support.netheron@gmail.com">support.netheron@gmail.com</a></p>
+    </div>
+    <nav aria-label="Privacy policies">
+      <b>Privacy</b>
+      <a href="https://minhson3756.github.io/app-policy/mossy_falls/privacy.html">Mossy Falls</a>
+      <a href="https://minhson3756.github.io/app-policy/namewake/privacy.html">Namewake</a>
+      <a href="https://minhson3756.github.io/app-policy/miner_keep/privacy.html">Miner’s Keep</a>
+    </nav>
+    <nav id="social" aria-label="Follow us" hidden><b>Follow us</b></nav>
+  </div>
+  <p class="fine">© 2026 Netheron. Google Play is a trademark of Google LLC.</p>
+</footer>
+
+<dialog id="cinema" aria-label="Trailer"><video controls playsinline></video><button type="button" class="shut">Close</button></dialog>
+<script src="site.js"></script>
+</body>
+</html>

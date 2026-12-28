@@ -17,3 +17,7 @@ python3 tools/serve.py
 **`app-ads.txt`** dùng cho AdMob: phải khớp với dòng AdMob đưa cho bạn (AdMob > Ứng dụng > app-ads.txt).
 
 **Đổi hình:** hình gốc của ChatGPT ở `art_src/`, sửa xong chạy `python3 tools/cut_art.py`.
+
+## Trang chính sách
+
+Thư mục `app-policy/` giữ các trang Privacy, Terms và Delete data của mọi game và app (chuyển từ kho `app-policy` cũ, 2026-12-28). Địa chỉ: `https://netherongames.github.io/app-policy/<tên app>/privacy.html`. Kho cũ phải còn hoạt động khi app đã phát hành hoặc Play Console còn dẫn tới đó.

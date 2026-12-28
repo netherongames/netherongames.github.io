@@ -109,8 +109,15 @@ function colour(t, dt) {
   valley.style.setProperty("--cx", cx + "px"); valley.style.setProperty("--cy", cy + "px"); valley.style.setProperty("--r", ring + "px");
 }
 
+/* ---- the opening loads first and alone; the pictures further down come once it is done, shortly before they are needed ---- */
+const soonSeen = new IntersectionObserver((list) => { for (const e of list) if (e.isIntersecting) {
+  soonSeen.unobserve(e.target); e.target.classList.add("near"); if (e.target.dataset.poster) e.target.poster = e.target.dataset.poster;
+} }, { rootMargin: "900px" });
+const later = () => $$("[data-poster], .valley").forEach((el) => soonSeen.observe(el));
+if (document.readyState === "complete") later(); else addEventListener("load", later);
+
 /* ---- films play only while they are on screen; blocks rise once ---- */
-const films = new IntersectionObserver((list) => { for (const e of list) { if (e.isIntersecting && !still) e.target.play().catch(() => {}); else e.target.pause(); } }, { rootMargin: "120px" });
+const films = new IntersectionObserver((list) => { for (const e of list) { if (e.isIntersecting && !still) e.target.play().catch(() => {}); else e.target.pause(); } }, { rootMargin: "-40px 0px" });   // below 0: the first film touches the bottom of the opening
 $$("video[data-play]").forEach((v) => films.observe(v));
 const rises = new IntersectionObserver((list) => { for (const e of list) if (e.isIntersecting) { e.target.classList.remove("wait"); rises.unobserve(e.target); } }, { rootMargin: "0px 0px -12% 0px" });
 $$(".rise").forEach((el) => { el.style.setProperty("--n", [...el.parentNode.children].indexOf(el)); if (el.getBoundingClientRect().top > innerHeight) el.classList.add("wait"); rises.observe(el); });
@@ -130,5 +137,5 @@ function frame(ms) {
   if (!still) { drift(); fly(t); for (const b of [sparks, rings, chips]) if (b.on) { b.g.globalAlpha = 1; b.g.clearRect(0, 0, b.w, b.h); b.step(b, t, dt); } }
   requestAnimationFrame(frame);
 }
-if (still || scrollY > 80) light(true); else { light(false); setTimeout(() => light(true), 650); }
+if (still || scrollY > 80) light(true); else { light(false); setTimeout(() => light(true), 300); }
 requestAnimationFrame(frame);

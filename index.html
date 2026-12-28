@@ -14,7 +14,9 @@
 <link rel="canonical" href="https://netherongames.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
-<link rel="preload" href="fonts/Fredoka-700.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fonts/Fredoka-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Nunito-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="site.js" as="script">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -48,11 +50,11 @@
 
 <section class="world mossy" id="mossy-falls" aria-labelledby="h-mossy">
   <svg class="rock roof" viewBox="0 0 1600 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1600V46C1520 92 1450 60 1360 74 1290 85 1262 118 1180 104 1090 88 1060 44 960 52 860 60 820 108 720 96 640 86 610 50 520 58 420 66 380 112 270 98 170 86 110 40 0 70Z"/></svg>
-  <video class="scene" data-play muted loop playsinline preload="none" poster="img/poster_mossy_pond.webp" src="video/mossy_pond.mp4" aria-hidden="true"></video>
+  <video class="scene" data-play muted loop playsinline preload="none" data-poster="img/poster_mossy_pond.webp" src="video/mossy_pond.mp4" aria-hidden="true"></video>
   <canvas class="rings" id="rings" aria-hidden="true"></canvas>
   <div class="in">
     <div class="words rise">
-      <img class="badge" src="img/icon_mossy.webp" alt="" width="72" height="72">
+      <img class="badge" src="img/icon_mossy.webp" alt="" width="72" height="72" loading="lazy">
       <h2 id="h-mossy">Mossy Falls</h2>
       <p>Fish from the pier, grow vegetables and turn a tree house into your own. Nothing here ever rushes you.</p>
       <div class="acts">
@@ -61,9 +63,9 @@
       </div>
     </div>
     <ul class="snaps">
-      <li class="rise"><video data-play muted loop playsinline preload="none" poster="img/poster_mossy_farm.webp" src="video/mossy_farm.mp4"></video><b>Sow and harvest</b></li>
-      <li class="rise"><video data-play muted loop playsinline preload="none" poster="img/poster_mossy_home.webp" src="video/mossy_home.mp4"></video><b>Make a home</b></li>
-      <li class="rise"><video data-play muted loop playsinline preload="none" poster="img/poster_mossy_dress.webp" src="video/mossy_dress.mp4"></video><b>Dress up</b></li>
+      <li class="rise"><video data-play muted loop playsinline preload="none" data-poster="img/poster_mossy_farm.webp" src="video/mossy_farm.mp4"></video><b>Sow and harvest</b></li>
+      <li class="rise"><video data-play muted loop playsinline preload="none" data-poster="img/poster_mossy_home.webp" src="video/mossy_home.mp4"></video><b>Make a home</b></li>
+      <li class="rise"><video data-play muted loop playsinline preload="none" data-poster="img/poster_mossy_dress.webp" src="video/mossy_dress.mp4"></video><b>Dress up</b></li>
     </ul>
   </div>
   <svg class="rock floor" viewBox="0 0 1600 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120H1600V60C1500 20 1400 74 1290 58 1180 42 1120 14 1000 34 880 54 830 90 700 70 580 52 520 18 400 36 280 54 180 88 0 50Z"/></svg>
@@ -74,7 +76,7 @@
   <div class="valley" id="valley" aria-hidden="true"><div class="grey"></div><div class="mist"></div><div class="colour"></div></div>
   <div class="in">
     <div class="words rise">
-      <img class="badge" src="img/icon_namewake.webp" alt="" width="72" height="72">
+      <img class="badge" src="img/icon_namewake.webp" alt="" width="72" height="72" loading="lazy">
       <h2 id="h-wake">Namewake</h2>
       <p>Whoever forgets their name turns grey. Win a fight and someone gets theirs back, and the colour returns around them.</p>
       <p class="small">A pixel art story, told chapter by chapter. No gacha, no energy, plays offline.</p>
@@ -83,7 +85,7 @@
         <a class="store" data-game="namewake" href="https://play.google.com/store/apps/details?id=com.netheron.namewake.pixel">Google Play</a>
       </div>
     </div>
-    <video class="fight rise" data-play muted loop playsinline preload="none" poster="img/poster_namewake_fight.webp" src="video/namewake_fight.mp4" aria-label="A fight in Namewake: colour comes back to the ground"></video>
+    <video class="fight rise" data-play muted loop playsinline preload="none" data-poster="img/poster_namewake_fight.webp" src="video/namewake_fight.mp4" aria-label="A fight in Namewake: colour comes back to the ground"></video>
   </div>
   <img class="nwhero" data-drift="-.08" src="img/nw_hero.webp" alt="" width="1000" height="574" loading="lazy">
   <svg class="rock floor" viewBox="0 0 1600 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120H1600V40C1480 80 1400 30 1270 44 1150 58 1090 96 960 78 840 62 790 24 660 38 540 50 480 92 350 76 230 62 140 22 0 58Z"/></svg>
@@ -91,9 +93,9 @@
 
 <section class="world keep" id="miners-keep" aria-labelledby="h-keep">
   <div class="in">
-    <video class="siege rise" data-play muted loop playsinline preload="none" poster="img/poster_miner_fight.webp" src="video/miner_fight.mp4" aria-label="Miner's Keep: the tower holds off a boss"></video>
+    <video class="siege rise" data-play muted loop playsinline preload="none" data-poster="img/poster_miner_fight.webp" src="video/miner_fight.mp4" aria-label="Miner's Keep: the tower holds off a boss"></video>
     <div class="words rise">
-      <img class="badge" src="img/icon_miner.webp" alt="" width="72" height="72">
+      <img class="badge" src="img/icon_miner.webp" alt="" width="72" height="72" loading="lazy">
       <h2 id="h-keep">Miner’s Keep</h2>
       <p>Every monster in the caves wants your tower gone. Hold the line up top while your miners dig below, even when the game is closed.</p>
       <div class="acts">
@@ -115,7 +117,7 @@
 
 <footer class="end" id="studio">
   <div class="in">
-    <img src="img/logo.webp" alt="" width="88" height="88">
+    <img src="img/logo.webp" alt="" width="88" height="88" loading="lazy">
     <div>
       <h2>Netheron is one very small studio.</h2>
       <p>If you found a bug, have an idea, or just want to say hello, write to us. We read everything.</p>

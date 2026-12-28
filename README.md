@@ -18,6 +18,8 @@ python3 tools/serve.py
 
 **Đổi hình:** hình gốc của ChatGPT ở `art_src/`, sửa xong chạy `python3 tools/cut_art.py`.
 
+**Tốc độ mở trang:** lúc đầu chỉ tải phần mở màn. Ảnh chờ của phim (`data-poster` trong `index.html`) và tranh Namewake chỉ tải khi sắp kéo tới. Chữ trong `fonts/` là bản rút gọn, chỉ có chữ Latin; đổi chữ thì để bản đầy đủ vào `art_src/fonts/` rồi chạy `python3 tools/make_fonts.py`.
+
 ## Trang chính sách
 
 Thư mục `app-policy/` giữ các trang Privacy, Terms và Delete data của **ba game** (`mossy_falls`, `namewake`, `miner_keep`; chuyển từ kho `app-policy` cũ, 2026-12-28). Địa chỉ: `https://netherongames.github.io/app-policy/<tên game>/privacy.html`. Sửa nội dung ở đây. Trang của các app khác vẫn ở kho cũ; ở đó, trang của ba game chỉ tự chuyển người xem sang đây, nên đừng xoá kho cũ.

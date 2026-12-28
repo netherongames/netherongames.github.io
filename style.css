@@ -1,7 +1,7 @@
-@font-face { font-family: Fredoka; font-weight: 600; font-display: swap; src: url(fonts/Fredoka-600.ttf); }
-@font-face { font-family: Fredoka; font-weight: 700; font-display: swap; src: url(fonts/Fredoka-700.ttf); }
-@font-face { font-family: Nunito; font-weight: 500; font-display: swap; src: url(fonts/Nunito-500.ttf); }
-@font-face { font-family: Nunito; font-weight: 700; font-display: swap; src: url(fonts/Nunito-700.ttf); }
+@font-face { font-family: Fredoka; font-weight: 600; font-display: swap; src: url(fonts/Fredoka-600.woff2) format("woff2"); }
+@font-face { font-family: Fredoka; font-weight: 700; font-display: swap; src: url(fonts/Fredoka-700.woff2) format("woff2"); }
+@font-face { font-family: Nunito; font-weight: 500; font-display: swap; src: url(fonts/Nunito-500.woff2) format("woff2"); }
+@font-face { font-family: Nunito; font-weight: 700; font-display: swap; src: url(fonts/Nunito-700.woff2) format("woff2"); }
 
 :root {
   --night: #16073f;      /* the sky of the studio's picture: every layer is cut on exactly this */
@@ -109,18 +109,18 @@ span.store { border: 0; padding-inline: 0; opacity: .9; }
 .wake { background: #7f8488; color: #fffaf0; --b: #1f7a78; --t: #fffaf0; --e: #0c4544; }
 .valley { position: absolute; inset: 0; z-index: -2; --cx: 74%; --cy: 58%; --r: 0px; }
 .valley > div { position: absolute; inset: 0; }
-.grey, .colour { background: url(img/nw_valley.webp) 62% 50% / cover; }
+.near .grey, .near .colour { background: url(img/nw_valley.webp) 62% 50% / cover; }   /* .near: site.js, shortly before it comes into view */
 .grey { filter: grayscale(1) brightness(.78) contrast(.95); }
 .mist { background: linear-gradient(95deg, #23262bd9, #23262b8c 40%, transparent 72%); }
 .colour { -webkit-mask: radial-gradient(circle at var(--cx) var(--cy), #000 calc(var(--r) * .72), transparent var(--r)); mask: radial-gradient(circle at var(--cx) var(--cy), #000 calc(var(--r) * .72), transparent var(--r)); }
 .wake .in { min-height: clamp(720px, 62vw, 940px); padding-top: clamp(140px, 16vw, 230px); padding-bottom: clamp(150px, 16vw, 230px); }
 .wake .words { text-shadow: 0 2px 14px #15181ccc; } .wake .btn { text-shadow: none; }
-.fight { width: min(27rem, 100%); margin-top: 40px; border-radius: 14px; border: 5px solid #2b1c12; }
+.fight { aspect-ratio: 16 / 9; width: min(27rem, 100%); margin-top: 40px; border-radius: 14px; border: 5px solid #2b1c12; }
 .nwhero { position: absolute; right: calc(var(--lane) * .35); bottom: -4%; width: clamp(460px, 53vw, 900px); height: auto; z-index: 0; animation: sway 7s ease-in-out infinite; transform-origin: 70% 100%; }
 
 .keep { background: linear-gradient(var(--rock), #1d0b1f 30%, #1c0c2b); --b: #ffc23d; --e: #a4510b; --t: #3a1606; }
 .keep .in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(28px, 5vw, 80px); align-items: center; padding-top: clamp(70px, 8vw, 120px); }
-.siege { width: 100%; border-radius: 26px; border: 6px solid #d98a2b; box-shadow: 0 0 0 4px #4b1f0c, 0 22px 60px #0008; }
+.siege { aspect-ratio: 640 / 746; width: 100%; border-radius: 26px; border: 6px solid #d98a2b; box-shadow: 0 0 0 4px #4b1f0c, 0 22px 60px #0008; }
 .cave { position: relative; margin-top: clamp(-40px, -2vw, 0px); -webkit-mask: linear-gradient(transparent, #000 17% 88%, transparent); mask: linear-gradient(transparent, #000 17% 88%, transparent); }
 .cave > img { width: 100%; height: auto; min-height: 460px; object-fit: cover; }
 .glow { position: absolute; left: var(--x); top: var(--y); width: 15%; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; mix-blend-mode: screen; background: radial-gradient(closest-side, #ffcf5e8c, #ff8a1e33 50%, transparent); animation: flick 3.7s var(--d, 0s) infinite; }

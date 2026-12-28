@@ -20,4 +20,4 @@ python3 tools/serve.py
 
 ## Trang chính sách
 
-Thư mục `app-policy/` giữ các trang Privacy, Terms và Delete data của mọi game và app (chuyển từ kho `app-policy` cũ, 2026-12-28). Địa chỉ: `https://netherongames.github.io/app-policy/<tên app>/privacy.html`. Kho cũ phải còn hoạt động khi app đã phát hành hoặc Play Console còn dẫn tới đó.
+Thư mục `app-policy/` giữ các trang Privacy, Terms và Delete data của **ba game** (`mossy_falls`, `namewake`, `miner_keep`; chuyển từ kho `app-policy` cũ, 2026-12-28). Địa chỉ: `https://netherongames.github.io/app-policy/<tên game>/privacy.html`. Sửa nội dung ở đây. Trang của các app khác vẫn ở kho cũ; ở đó, trang của ba game chỉ tự chuyển người xem sang đây, nên đừng xoá kho cũ.
